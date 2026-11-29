@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>パスキー登録 | WebAuthn Test</title>
+    {% load static %}
+</head>
+<body>
+    <h1>パスキー登録</h1>
+
+    <p>パスキーを登録します。</p>
+
+    <button type="button" id="register-button">
+        パスキーを登録
+    </button>
+
+    <p>
+        <a href="{% url 'webauthn_test:index' %}">
+            トップページへ戻る
+        </a>
+    </p>
+    <script src="{% static 'webauthn_test/passkey.js' %}?v=3"></script>
+</body>
+</html>
