@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WebAuthn Test</title>
+</head>
+<body>
+    <h1>WebAuthn Test</h1>
+
+    <section>
+        <h2>新規登録</h2>
+        <p>ユーザー名を登録して、パスキーを作成します。</p>
+        <a href="{% url 'webauthn_test:register' %}">
+            新規登録へ
+        </a>
+    </section>
+
+    <section>
+        <h2>ログイン</h2>
+        <p>登録済みのパスキーを使ってログインします。</p>
+        <a href="{% url 'webauthn_test:login' %}">
+            パスキーでログイン
+        </a>
+    </section>
+</body>
+</html>

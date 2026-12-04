@@ -38,6 +38,7 @@ INSTALLED_APPS = [
     "django.contrib.staticfiles",
     "django.contrib.humanize",
     "django.contrib.sites",
+    "web_svc.webauthn_test",
     # django-allauth
     "allauth",
     "allauth.account",

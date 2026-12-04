@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Passkey Login</title>
+    {% load static %}
+</head>
+<body>
+    <h1>パスキーでログイン</h1>
+
+    <p>登録済みのパスキーを使ってログインします。</p>
+
+    <button id="login-button" type="button">
+        パスキーでログイン
+    </button>
+
+    <p>
+        <a href="{% url 'webauthn_test:index' %}">トップへ戻る</a>
+    </p>
+    <script src="{% static 'webauthn_test/login.js' %}?v=2"></script>
+</body>
+</html>
