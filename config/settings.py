@@ -38,6 +38,8 @@ INSTALLED_APPS = [
     "django.contrib.staticfiles",
     "django.contrib.humanize",
     "django.contrib.sites",
+
+    "web_svc.accounts",
     "web_svc.webauthn_test",
     # django-allauth
     "allauth",
@@ -165,5 +167,7 @@ ACCOUNT_SIGNUP_FIELDS = [
     "password1*",
     "password2*",
 ]
+
+AUTH_USER_MODEL = "accounts.User"
 
 ACCOUNT_LOGIN_METHODS = {"email"}
